@@ -1,0 +1,15 @@
+[project]
+name = "basement-email-processor"
+version = "0.1.0"
+description = "AWS Lambda function for processing basement emails"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
+
